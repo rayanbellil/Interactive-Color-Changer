@@ -16,6 +16,7 @@ body{
     border: solid 1px black;
     border-radius: 5px;
     background-color: aqua;
+    transition: 0.4s;
 }
 .button-container{
     width: 200px;
